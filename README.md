@@ -218,13 +218,17 @@ Please refer to the paper for the complete experimental protocol, quantitative c
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{
-berardini2026distribution,
-title={Distribution Alignment for One-Shot Federated Learning via Optimal Transport},
-author={Daniele Berardini and Vito Paolo Pastore and Vittorio Murino},
-booktitle={Forty-third International Conference on Machine Learning},
-year={2026},
-url={https://openreview.net/forum?id=LChZtIOER6}
+@inproceedings{berardini2026slotalign,
+  title = {Distribution Alignment for One-Shot Federated Learning via Optimal Transport},
+  author = {Berardini, Daniele and Pastore, Vito Paolo and Murino, Vittorio},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = {7579--7592},
+  year = {2026},
+  volume = {306},
+  series = {Proceedings of Machine Learning Research},
+  month = {06--11 Jul},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/berardini26a.html},
 }
 ```
 
