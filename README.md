@@ -11,6 +11,7 @@ Official repository for the ICML 2026 regular paper:
 > Daniele Berardini, Vito Paolo Pastore, Vittorio Murino  
 > *Proceedings of the 43rd International Conference on Machine Learning (ICML), 2026.*
 
+[[PMLR]](https://proceedings.mlr.press/v306/berardini26a.html)
 [[OpenReview]](https://openreview.net/forum?id=LChZtIOER6)
 [[arXiv]](https://arxiv.org/abs/2606.16655)
 
